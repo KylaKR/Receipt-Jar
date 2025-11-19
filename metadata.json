@@ -1,0 +1,7 @@
+{
+  "name": "Receipt Jar",
+  "description": "The essential expense tracker for freelancers. Snap receipts, organize into trip folders, and generate AI-powered PDF reimbursement reports instantly.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
